@@ -35,7 +35,7 @@ Next, install numpy, which is required for generating python wrappers, and matpl
 
 Finally, you may be interested in installing some other useful packages:
 
- sudo port install py27-ipython
+ sudo port install py27-ipython (a better interactive python shell)
 
 Make sure that you are using the correct version of Python. The command
 
@@ -43,7 +43,7 @@ Make sure that you are using the correct version of Python. The command
 
 should give
 
- /opt/local/bin/python
+ /opt/local/bin/python 
 
 If not, modify your system path, and then type `rehash` (tcsh) or `hash -r` (bash) for the modifications to take effect.
 
