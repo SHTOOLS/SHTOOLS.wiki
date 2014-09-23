@@ -21,7 +21,7 @@ If not already installed, install [http://www.macports.org/install.php MacPorts]
 Update MacPorts and the previously installed packages using:
 
  sudo port selfupdate
- port upgrade outdated
+ sudo port upgrade outdated
 
 Next, install Python (version 2.7), and set it as the default version:
 
