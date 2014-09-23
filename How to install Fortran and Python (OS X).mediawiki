@@ -28,10 +28,14 @@ Next, install Python (version 2.7), and set it as the default version:
  sudo port install python27
  sudo port select --set python python27
 
-Finally, install numpy, which is required for generating python wrappers, and matplotlib, which is useful for visualizing output:
+Next, install numpy, which is required for generating python wrappers, and matplotlib, which is required for visualizing output in the example files
 
  sudo port install py27-numpy
  sudo port install py27-matplotlib
+
+Finally, you may be interested in installing some other useful packages:
+
+ sudo port install py27-ipython
 
 Make sure that you are using the correct version of Python. The command
 
