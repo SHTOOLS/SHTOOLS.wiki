@@ -45,7 +45,7 @@ should give
 
  /opt/local/bin/python 
 
-If not, modify your system path, and then type `rehash` (tcsh) or `hash -r` (bash) for the modifications to take effect.
+If not, modify your system path, and then type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect.
 
 It might be possible to install python using brew, but after three days of trying, I gave up. If you would like to try for yourself, then follow these instructions:
 
