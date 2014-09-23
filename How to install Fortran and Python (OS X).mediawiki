@@ -45,9 +45,9 @@ should give
 
  /opt/local/bin/python 
 
-If not, modify your system path, and then type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect.
+If not, modify your system path and then type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect.
 
-It might be possible to install python using brew, but after three days of trying, I gave up. If you would like to try for yourself, then follow these instructions:
+It might be possible to install python using brew, but after three days of trying I gave up. If you would like to try for yourself, then follow these instructions:
 
 * [http://joernhees.de/blog/2014/02/25/scientific-python-on-mac-os-x-10-9-with-homebrew/ Scientific Python on Mac OS X 10.9 with homebrew]
 * [http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/ Installing scientific Python on Mac OS X]
