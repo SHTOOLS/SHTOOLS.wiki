@@ -18,7 +18,7 @@ Lastly, install gfortran which is part of the gcc package:
 
 If not already installed, install [http://www.macports.org/install.php MacPorts].
 
-Update MacPorts and the previously installed ports using:
+Update MacPorts and the previously installed packages using:
 
  sudo port selfupdate
  port upgrade outdated
