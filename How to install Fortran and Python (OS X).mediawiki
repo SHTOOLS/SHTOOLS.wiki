@@ -18,7 +18,7 @@ This should install an executable named something like "gfortran-mp-4.9" in the 
 
 Make sure that you are using the correct version of gfortran. The command
 
- which python
+ which gfortran
 
 should give
 
