@@ -64,9 +64,13 @@ If brew is already installed, update it and the previously installed packages us
  brew update
  brew upgrade
 
-To install gfortran, which is part of the gcc package, se:
+To install gfortran, which is part of the gcc package, use:
 
  brew install gcc
+
+This should place a link to gfortran at
+
+ /usr/local/bin/gfortran
 
 To install Python, follow the instructions on these pages:
 
