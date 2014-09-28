@@ -1,20 +1,5 @@
 = OS X =
-== Install gfortran using brew ==
-
-To install brew, use the following command in the terminal window:
-
- ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
-If brew is already installed, update it and the previously installed packages using
-
- brew update
- brew upgrade
-
-Lastly, install gfortran which is part of the gcc package:
-
- brew install gcc
-
-== Install Python using MacPorts ==
+== Install gfortran unsig MacPorts ==
 
 If not already installed, install [http://www.macports.org/install.php MacPorts].
 
@@ -23,7 +8,27 @@ Update MacPorts and the previously installed packages using:
  sudo port selfupdate
  sudo port upgrade outdated
 
-Next, install Python (version 2.7), and set it as the default version:
+Install gfortran, which is part of the gcc package using:
+ 
+ sudo port install gcc
+
+This should install an executable named something like "gfortran-mp-4.9" in the folder "/opt/local/bin". To make a symbolic link to the name "gfortran", use the command
+
+ sudo ln -s /opt/local/bin/gfortran-mp-4.9 gfortran
+
+Make sure that you are using the correct version of gfortran. The command
+
+ which python
+
+should give
+
+ /opt/local/bin/gfortran
+
+If not, modify your system path and then type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect.
+
+== Install Python using MacPorts ==
+
+Install Python (version 2.7), and set it as the default version:
 
  sudo port install python27
  sudo port select --set python python27
@@ -47,13 +52,23 @@ should give
 
 If not, modify your system path and then type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect.
 
-It might be possible to install python and the required packages using brew, but after three days of trying I gave up. If you would like to try for yourself, follow these instructions:
+==Installing using brew==
+It might be possible to install gfortran, python and the required packages using brew, but after three days of trying I gave up. 
+
+To install brew, use the following command in the terminal window:
+
+ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+If brew is already installed, update it and the previously installed packages using
+
+ brew update
+ brew upgrade
+
+To install gfortran, which is part of the gcc package, se:
+
+ brew install gcc
+
+To install Python, follow the instructions on these pages:
 
 * [http://joernhees.de/blog/2014/02/25/scientific-python-on-mac-os-x-10-9-with-homebrew/ Scientific Python on Mac OS X 10.9 with homebrew]
 * [http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/ Installing scientific Python on Mac OS X]
-
-
-
-
-
-
