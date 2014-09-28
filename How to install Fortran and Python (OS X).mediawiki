@@ -14,7 +14,7 @@ Install gfortran, which is part of the gcc package using:
 
 This should install an executable named something like "gfortran-mp-4.9" in the folder "/opt/local/bin". To make a symbolic link to the name "gfortran", use the command
 
- sudo ln -s /opt/local/bin/gfortran-mp-4.9 gfortran
+ sudo ln -s /opt/local/bin/gfortran-mp-4.9 /opt/local/bin/gfortran
 
 Make sure that you are using the correct version of gfortran. The command
 
