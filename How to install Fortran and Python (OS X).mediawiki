@@ -1,5 +1,5 @@
 = OS X =
-== Install gfortran unsig MacPorts ==
+== Install gfortran using MacPorts ==
 
 If not already installed, install [http://www.macports.org/install.php MacPorts].
 
