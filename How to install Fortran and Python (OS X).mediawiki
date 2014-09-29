@@ -40,7 +40,9 @@ should give
  /opt/local/bin/gfortran
  /opt/local/bin/python 
 
-If not, modify your system path and then type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect.
+If not, type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect. If this doesn't work, then /opt/local/bin is probably not in your system path. To see the current path, use
+
+ echo $PATH 
 
 ==Install using brew==
 It might be possible to install gfortran, python and the required packages using brew, but after three days of trying I gave up. 
