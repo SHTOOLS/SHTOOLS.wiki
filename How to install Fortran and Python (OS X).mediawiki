@@ -40,7 +40,7 @@ should give
  /opt/local/bin/gfortran
  /opt/local/bin/python 
 
-If not, type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect. If this doesn't work, then /opt/local/bin is probably not in your system path. To see the current path, use
+If not, type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect. If this doesn't work, then /opt/local/bin is probably not in your system path, or it is found later than a previously installed version of gfortran and/or python. To see the current path, use
 
  echo $PATH 
 
