@@ -30,7 +30,7 @@ Finally, you may be interested in installing some other useful packages:
 
  sudo port install py27-ipython (a better interactive python shell)
 
-Make sure that you are using the correct version of gfortran python. The commands
+Make sure that you are using the correct version of gfortran and python. The commands
 
  which gfortran
  which python
