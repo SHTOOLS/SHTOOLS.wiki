@@ -2,7 +2,7 @@
 
 SHTOOLS is an archive of fortran 95 based software and python wrappers that can be used to perform spherical harmonic transforms and reconstructions, rotations of data expressed in spherical harmonics, and multitaper spectral analyses on the sphere.
 
-[https://github.com/MarkWieczorek/SHTOOLS/releases '''Download'''] the latest release
+[https://github.com/MarkWieczorek/SHTOOLS/releases '''Download'''] '''the latest release.'''
 
 ==Documentation==
 * SHTOOLS [http://shtools.ipgp.fr/ web documentation]
