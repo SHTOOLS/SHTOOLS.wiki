@@ -26,9 +26,13 @@ Next, install numpy, which is required for generating python wrappers, and matpl
  sudo port install py27-numpy
  sudo port install py27-matplotlib
 
-Finally, you may be interested in installing some other useful packages:
+Finally, you may be interested in installing some ipython-related packages that are very useful
 
  sudo port install py27-ipython (a better interactive python shell)
+ sudo port install py27-zmq (necessary for ipython notebooks)
+ sudo port install py27-jinja2 (necessary for ipython notebook)
+ sudo port install py27-pyqt4 (necessary for ipython qtconsole)
+ sudo port install py27-pygments (necessary for ipython qtconsole)
 
 Make sure that you are using the correct version of gfortran and python. The commands
 
