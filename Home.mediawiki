@@ -11,4 +11,4 @@ SHTOOLS is an archive of fortran 95 and python software that can be used to perf
 * [[Python Instructions|How to use SHTOOLS in Python]]
 * [[SHTOOLS development schedule]]
 
-''Keep up to date by following SHTOOLS on [https://twitter.com/SH_tools Twitter].''
+Keep up to date by following SHTOOLS on [https://twitter.com/SH_tools Twitter].
