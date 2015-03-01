@@ -9,7 +9,7 @@ Add man pages for Python routines and Python web documentation.
 
 ### v0.3.2
 
-Add SHTOOLS grid and spherical harmonic coefficient Python classes (and associated attributes). Start write a manuscript describing SHTOOLS, for publication in a geosciences journal such as AGU Earth and Space Science.
+Add SHTOOLS grid and spherical harmonic coefficient Python classes (and associated attributes). Start to write a manuscript describing SHTOOLS, for publication in a geosciences journal such as AGU Earth and Space Science.
 
 ### v0.3.3
 
