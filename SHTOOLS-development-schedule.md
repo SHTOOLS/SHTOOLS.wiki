@@ -1,4 +1,5 @@
-### v0.3 release
+## Releases
+### v0.3
 
 Add full support for Python.
 
@@ -14,9 +15,7 @@ Add SHTOOLS grid and spherical harmonic coefficient Python classes (and associat
 
 Add Python example programs, similar those written in Fortran.
 
-### Publish manuscript
-
-### To do, wish list
+## To do, wish list
 - Make a configuration file to determine if underscores need to be appended to LAPACK and FFTW routine names.
 - Rewrite the Legendre functions such that they are accurate beyond degree 2800.
 - Rewrite the spherical harmonic rotation routines such that they are done using real harmonics as in Blanco et al. (1997).
