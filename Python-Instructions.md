@@ -1,8 +1,7 @@
 ### Installation:
 
-1. download the python-wrapper branch of shtools
-1. change the compiler in the shtools Makefile to gfortran
-1. compile with make python-wrapper
+1. Download the python-wrapper branch of shoots
+1. Compile with `make python`
 
 ### A mini SHTOOLS tour in Ipython:
 import the pyshtools module: `import pyshtools`
