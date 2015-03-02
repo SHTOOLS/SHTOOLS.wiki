@@ -4,8 +4,8 @@
 1. Compile with `make python`
 
 ### A mini SHTOOLS tour in Ipython:
-import the pyshtools module: `import pyshtools`
+import the pyshtools module: `import pyshtools as shtools`
 
-Explore the library content: `pyshtools.<TAB>` 
+Explore the library content: `shtools.<TAB>` 
 
-See input/output of a function: `pyshtools.pyshexpanddh?`
+See input/output of a function: `shtools.pyshexpanddh?`
