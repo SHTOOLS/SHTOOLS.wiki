@@ -1,11 +1,11 @@
 ### Installation:
 
-1. Download the python-wrapper branch of shoots
+1. Download the python-wrapper branch of shtools
 1. Compile with `make python`
 
-### A mini SHTOOLS tour in Ipython:
-import the pyshtools module: `import pyshtools as shtools`
+### A short tour of SHTOOLS in Ipython:
+import the pyshtools module: `import pyshtools as shtools`.
 
-Explore the library content: `shtools.<TAB>` 
+Explore the contents of the shtools library: `shtools.<TAB>`, where `<TAB>` is the tab key.
 
-See input/output of a function: `shtools.pyshexpanddh?`
+Read the documentation of a function: `shtools.pyshexpanddh?`.
