@@ -1,4 +1,10 @@
 = OS X =
+Before installing SHTOOLS, you will need to install the following dependencies:
+* a Fortran 95 compiler, such as fortran
+* python
+* the FFT library FFTW3
+* the linear algebra libraries LAPACK and BLAS.
+
 == Install using MacPorts ==
 
 If not already installed, install [http://www.macports.org/install.php MacPorts].
