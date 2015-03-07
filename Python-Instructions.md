@@ -1,6 +1,6 @@
 ### Installation:
 
-1. Download the python-wrapper branch of shtools
+1. Download the master branch of shtools
 1. Compile with `make python`
 
 ### A short tour of SHTOOLS in Ipython:
