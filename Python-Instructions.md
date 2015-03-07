@@ -10,4 +10,4 @@ Explore the contents of the shtools library: `shtools.<TAB>`, where `<TAB>` is t
 
 Read the documentation of a function: `shtools.pyshexpanddh?`.
 
-Explore the SHTOOLS predefined constants : `shtools.constant<tab>`.
+Explore the SHTOOLS predefined constants : `shtools.constant<TAB>`.
