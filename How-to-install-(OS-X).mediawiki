@@ -5,7 +5,7 @@ Before installing SHTOOLS, you will need to install the following dependencies:
 * the FFT library FFTW3
 * the linear algebra libraries LAPACK and BLAS.
 
-== Install using MacPorts ==
+== Install using MacPorts (preferred for Python) ==
 
 If not already installed, install [http://www.macports.org/install.php MacPorts].
 
@@ -54,8 +54,7 @@ If not, type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to ta
 
  echo $PATH 
 
-==Install using brew==
-It should be possible to install gfortran, python and the required packages using brew, but I ran into problems installing python. 
+==Install using brew (preferred for everything but python)== 
 
 To install brew, use the following command in the terminal window:
 
