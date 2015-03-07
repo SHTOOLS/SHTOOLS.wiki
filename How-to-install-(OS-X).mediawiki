@@ -55,7 +55,7 @@ If not, type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to ta
  echo $PATH 
 
 ==Install using brew==
-It might be possible to install gfortran, python and the required packages using brew, but after three days of trying, and problems with all packages, I gave up. 
+It should be possible to install gfortran, python and the required packages using brew, but I ran into problems installing python. 
 
 To install brew, use the following command in the terminal window:
 
@@ -73,6 +73,10 @@ To install gfortran, which is part of the gcc package, use:
 This should place a link to gfortran at
 
  /usr/local/bin/gfortran
+
+To install fftw3, use:
+
+ brew install --with-fortran fftw
 
 To install Python, follow the instructions on these pages:
 
