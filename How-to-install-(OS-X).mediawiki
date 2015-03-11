@@ -8,8 +8,6 @@ The Xcode developer tools can be installed from the App Store, and successful in
 
  /System/Library/Frameworks/Python.framework/Versions/Current/Extras/bin /usr/bin
 
-gfotran and FFTW3 are most easily installed using the <code>brew</code> application installer
-
 ==Install gcc and FFTW3 using brew== 
 
 To install brew, use the following command in the terminal window:
