@@ -1,13 +1,43 @@
 = OS X =
 Before installing SHTOOLS, you will need to install the following dependencies:
-* a Fortran 95 compiler, such as gfortran
-* python
+* a Fortran 95 compiler, such as gfortran which is part of gcc, and
 * the FFT library FFTW3
-* the linear algebra libraries LAPACK and BLAS.
+* Xcode developer tools
 
-== Install using MacPorts (preferred for Python) ==
+The Xcode developer tools can be installed from the App Store, and successful install installation of Xcode should also provide a working Python distribution. The LAPACK and BLAS libraries are probably installed on your computer (but if they aren't let me know). 
 
-If not already installed, install [http://www.macports.org/install.php MacPorts].
+It will be necessary to access the python and f2py executables. To use the default OS X versions, add the following to your path:
+
+ /System/Library/Frameworks/Python.framework/Versions/Current/Extras/bin /usr/bin
+
+gfotran and FFTW3 are most easily installed using the <code>brew</code> application installer
+
+==Install gcc and FFTW3 using brew== 
+
+To install brew, use the following command in the terminal window:
+
+ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+If brew is already installed, update it and the previously installed packages using
+
+ brew update
+ brew upgrade
+
+To install gfortran, which is part of the gcc package, use:
+
+ brew install gcc
+
+This should place a link to gfortran at
+
+ /usr/local/bin/gfortran
+
+To install fftw3, use:
+
+ brew install --with-fortran fftw
+
+== Install Python and gfortran using MacPorts ==
+
+You can alternatively install gfortran and python using MacPorts. If not already installed, install [http://www.macports.org/install.php MacPorts].
 
 Update MacPorts and the previously installed packages using:
 
@@ -53,31 +83,3 @@ should give
 If not, type ''rehash'' (tcsh) or ''hash -r'' (bash) for the modifications to take effect. If this doesn't work, then /opt/local/bin is probably not in your system path, or it is found later than a previously installed version of gfortran and/or python. To see the current path, use
 
  echo $PATH 
-
-==Install using brew (preferred for everything but python)== 
-
-To install brew, use the following command in the terminal window:
-
- ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
-If brew is already installed, update it and the previously installed packages using
-
- brew update
- brew upgrade
-
-To install gfortran, which is part of the gcc package, use:
-
- brew install gcc
-
-This should place a link to gfortran at
-
- /usr/local/bin/gfortran
-
-To install fftw3, use:
-
- brew install --with-fortran fftw
-
-To install Python, follow the instructions on these pages:
-
-* [http://joernhees.de/blog/2014/02/25/scientific-python-on-mac-os-x-10-9-with-homebrew/ Scientific Python on Mac OS X 10.9 with homebrew]
-* [http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/ Installing scientific Python on Mac OS X]
