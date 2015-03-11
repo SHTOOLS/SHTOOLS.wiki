@@ -1,7 +1,7 @@
 = OS X =
 Before installing SHTOOLS, you will need to install the following dependencies:
-* a Fortran 95 compiler, such as gfortran which is part of gcc, and
-* the FFT library FFTW3
+* a Fortran 95 compiler, such as gfortran which is part of gcc,
+* the FFT library FFTW3, and
 * Xcode developer tools
 
 The Xcode developer tools can be installed from the App Store, and successful install installation of Xcode should also provide a working Python distribution. The LAPACK and BLAS libraries are probably installed on your computer (but if they aren't let me know). 
