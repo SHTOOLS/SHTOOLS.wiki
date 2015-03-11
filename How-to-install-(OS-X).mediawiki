@@ -4,7 +4,7 @@ Before installing SHTOOLS, you will need to install the following dependencies:
 * the FFT library FFTW3, and
 * Xcode developer tools
 
-The Xcode developer tools can be installed from the App Store, and successful install installation of Xcode should also provide a working Python distribution. The LAPACK and BLAS libraries are probably installed on your computer (but if they aren't let me know). 
+The Xcode developer tools can be installed from the App Store, and successful installation of Xcode should also provide a working Python distribution. The LAPACK and BLAS libraries are probably installed on your computer (but if they aren't let me know). 
 
 It will be necessary to access the python and f2py executables. To use the default OS X versions, add the following to your path:
 
