@@ -1,5 +1,3 @@
-= OS X =
-
 == Install SHTOOLS using brew ==
 
 The easiest way to install SHTOOLS is by <code>brew</code>. Before doing so, you should first install Xcode from the App Store, if it is not already installed. To install brew, use the following command in the terminal window:
