@@ -55,6 +55,11 @@ To install fftw3, use:
 
  brew install --with-fortran fftw
 
+After the dependencies are installed, change to the SHTOOLS directory and enter
+
+ make
+ make python
+
 == Install Python and gfortran using MacPorts ==
 
 You can alternatively install gfortran and python using MacPorts. If not already installed, install [http://www.macports.org/install.php MacPorts].
