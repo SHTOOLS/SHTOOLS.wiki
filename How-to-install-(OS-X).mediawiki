@@ -20,7 +20,7 @@ That's it! The SHTOOLS files will be installed in the standard <code>/usr/local/
  /usr/local/lib (libSHTOOLS.a)
  /usr/local/include (fftw3.mod, planetsconstants.mod, shtools.mod)
  /usr/local/share/shtools/examples (example files)
- /usr/local/share/man (man pages)
+ /usr/local/share/man/man1 (man pages)
  /usr/local/share/doc/shtools (web documentation)
 
 == Manual installation ==
