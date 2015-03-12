@@ -1,4 +1,31 @@
 = OS X =
+
+== Install SHTOOLS using brew ==
+
+The easiest way to install SHTOOLS is by <code>brew</code>. Before doing so, you should first install Xcode from the App Store, if it is not already installed. To install brew, use the following command in the terminal window:
+
+ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+If brew is already installed, you should update it and the previously installed packages using
+
+ brew update
+ brew upgrade
+
+Next, add the SHTOOLS homebrew tap, and install it
+
+ brew tap shtools/shtools
+ brew install shtools
+
+That's it! The SHTOOLS files will be installed in the standard <code>/usr/local/</code> directories:
+
+ /usr/local/lib/python2.7/site-packages/pyshtools (python module)
+ /usr/local/lib (libSHTOOLS.a)
+ /usr/local/include (fftw3.mod, planetsconstants.mod, shtools.mod)
+ /usr/local/share/shtools/examples (example files)
+ /usr/local/share/man (man pages)
+ /usr/local/share/doc/shtools (web documentation)
+
+== Manual installation ==
 Before installing SHTOOLS, you will need to install the following dependencies:
 * a Fortran 95 compiler, such as gfortran which is part of gcc,
 * the FFT library FFTW3, and
