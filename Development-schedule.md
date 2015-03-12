@@ -1,8 +1,4 @@
 ## Releases
-### v0.3
-
-Add full support for Python.
-
 ### v0.3.1
 
 Add man pages for Python routines and Python web documentation.
