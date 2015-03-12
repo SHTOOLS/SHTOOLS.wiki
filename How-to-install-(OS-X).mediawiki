@@ -24,7 +24,7 @@ That's it! The SHTOOLS files will be installed in the standard <code>/usr/local/
  /usr/local/share/doc/shtools (web documentation)
 
 == Manual installation ==
-To offer more freedom that with a simple brew installation, SHTOOLS can also be installed manually at the command line. Before installing SHTOOLS, you will first need to install the following dependencies:
+To offer more freedom than with a simple brew installation, SHTOOLS can also be installed manually at the command line, step by step. Before installing SHTOOLS, you will first need to install the following dependencies:
 * a Fortran 95 compiler, such as gfortran which is part of gcc,
 * the FFT library FFTW3, and
 * Xcode developer tools
