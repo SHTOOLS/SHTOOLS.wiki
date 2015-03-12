@@ -26,7 +26,7 @@ That's it! The SHTOOLS files will be installed in the standard <code>/usr/local/
  /usr/local/share/doc/shtools (web documentation)
 
 == Manual installation ==
-Before installing SHTOOLS, you will need to install the following dependencies:
+To offer more freedom that with a simple brew installation, SHTOOLS can also be installed manually at the command line. Before installing SHTOOLS, you will first need to install the following dependencies:
 * a Fortran 95 compiler, such as gfortran which is part of gcc,
 * the FFT library FFTW3, and
 * Xcode developer tools
@@ -36,9 +36,7 @@ The Xcode developer tools can be installed from the App Store, and successful in
  /System/Library/Frameworks/Python.framework/Versions/Current/Extras/bin
  /usr/bin
 
-==Install gcc and FFTW3 using brew== 
-
-To install brew, use the following command in the terminal window:
+<code>gfortran</code> and <code>FFTW3</code> are most easily installed using <code>brew</code>.To install brew, use the following command in the terminal window:
 
  ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
