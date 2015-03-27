@@ -1,9 +1,11 @@
-### Installation:
+## SHTOOLS for Python
+
+### Installation
 
 1. Download the master branch of shtools
 1. Compile with `make python`
 
-### A short tour of SHTOOLS in Ipython:
+### A short tour of SHTOOLS in Ipython
 import the pyshtools module: `import pyshtools as shtools`.
 
 Explore the contents of the shtools library: `shtools.<TAB>`, where `<TAB>` is the tab key.
@@ -11,3 +13,31 @@ Explore the contents of the shtools library: `shtools.<TAB>`, where `<TAB>` is t
 Read the documentation of a function: `shtools.pyshexpanddh?`.
 
 Explore the SHTOOLS predefined constants : `shtools.constant<TAB>`.
+
+### spherical harmonics transforms
+Here is an example of generating a simple random field on the sphere from a given
+power spectrum and random coefficients:
+
+```python
+#---- imports ----
+import sys
+import numpy as np
+import matplotlib.pyplot as plt
+
+sys.path.append('/shtoolspath')
+from pyshtools import MakeGridDH
+
+#---- generate normal distributed coefficients ----
+nl      = 201                 #201 degrees from l=0 to l=200
+ls      = np.arange(nl)       #this array contains the degrees
+power   = 1./(5**2+ls**2)**2  #coefficient power, scalelength: l=5
+coeffs  = np.random.normal(size=2*nl*nl).reshape(2,nl,nl) #dimensions refer to (a/b, l, m)
+coeffs *= np.sqrt(power).reshape(1,nl,1)                  #multiply coefficients along l axis
+
+#---- spherical harmonics transform ----
+grid    = MakeGridDH(coeffs)
+
+#--- for plotting only ---
+plt.imshow(grid)
+plt.show()
+```
