@@ -1,4 +1,4 @@
-## SHTOOLS for Python
+# SHTOOLS for Python
 
 ### Installation
 
@@ -41,3 +41,5 @@ grid    = MakeGridDH(coeffs)
 plt.imshow(grid)
 plt.show()
 ```
+
+[[images/shtransform1.png]]
