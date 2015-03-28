@@ -1,4 +1,4 @@
-# The PYSHTOOLS Python Module
+# The PYSHTOOLS Module
 
 ### Installation
 
