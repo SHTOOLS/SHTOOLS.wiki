@@ -10,5 +10,6 @@ SHTOOLS is an archive of Fortran 95 and Python software that can be used to perf
 ** [[How to install (OS X)|OS X]]
 * [[Python Instructions|How to use SHTOOLS in Python]]
 * [[Development schedule]]
+* [[Contributors]]
 
 ''Keep up to date by following SHTOOLS on [https://twitter.com/SH_tools Twitter].''
