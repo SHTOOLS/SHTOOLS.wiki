@@ -8,8 +8,9 @@
 
 ### v0.3.2
 
-- Improve python examples, by adding gallery to the web page
-- Add Python 3 support
+- Improve python examples, by adding gallery to the web page.
+- Make all images publication quality.
+- Add Python 3 support.
 
 ## To do / wish list
 - Make a configuration file to determine if underscores need to be appended to LAPACK and FFTW routine names.
