@@ -58,7 +58,10 @@ To install fftw3, use:
 After the dependencies are installed, change to the SHTOOLS directory and enter
 
  make
- make python
+
+To place the SHTOOLS files in /usr/local/, enter
+
+ make install
 
 == Install Python and gfortran using MacPorts ==
 
