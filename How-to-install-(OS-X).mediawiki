@@ -31,8 +31,13 @@ To offer more freedom than with a simple brew installation, SHTOOLS can also be 
 
 The Xcode developer tools can be installed from the App Store, and successful installation of Xcode should also provide a working Python distribution and the LAPACK and BLAS libraries. It will be necessary to access the <code>python</code> and <code>f2py</code> executables: to use the default OS X versions, add the following to your path
 
- /System/Library/Frameworks/Python.framework/Versions/Current/Extras/bin
- /usr/bin
+ /System/Library/Frameworks/Python.framework/Versions/Current/Extras/bin (for f2py)
+ /usr/bin (for python)
+
+To use the brew version of Python instead (which is not necessary), enter:
+
+ brew install python
+ pip install matplotlib ipython numpy
 
 <code>gfortran</code> and <code>FFTW3</code> are most easily installed using <code>brew</code>.To install brew, use the following command in the terminal window:
 
@@ -54,11 +59,6 @@ This should place a link to gfortran at
 To install fftw3, use:
 
  brew install --with-fortran fftw
-
-To install the brew version of Python (which is not necessary, as OS X has a working Python installation), enter:
-
- brew install python
- pip install matplotlib ipython numpy
 
 After the dependencies are installed, change to the SHTOOLS directory and enter
 
