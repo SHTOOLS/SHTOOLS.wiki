@@ -29,10 +29,13 @@ To offer more freedom than with a simple brew installation, SHTOOLS can also be 
 * the FFT library FFTW3, and
 * Xcode developer tools
 
-The Xcode developer tools can be installed from the App Store, and successful installation of Xcode should also provide a working Python distribution and the LAPACK and BLAS libraries. It will be necessary to access the <code>python</code> and <code>f2py</code> executables: to use the default OS X versions, add the following to your path
+The Xcode developer tools can be installed from the App Store, and successful installation of Xcode should also provide a working Python distribution and the LAPACK and BLAS libraries. It will be necessary to access the <code>python</code> and <code>f2py</code> executables: to use the default OS X versions, add the following to your path for <code>f2py</code>
 
- /System/Library/Frameworks/Python.framework/Versions/Current/Extras/bin (for f2py)
- /usr/bin (for python)
+ /System/Library/Frameworks/Python.framework/Versions/Current/Extras/bin
+
+and <code>python</code>
+
+ /usr/bin
 
 To use the brew version of Python instead (which is not necessary), enter:
 
