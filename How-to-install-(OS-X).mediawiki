@@ -55,6 +55,11 @@ To install fftw3, use:
 
  brew install --with-fortran fftw
 
+To install the brew version of Python (which is not necessary, as OS X has a working Python installation), enter:
+
+ brew install python
+ pip install matplotlib ipython numpy
+
 After the dependencies are installed, change to the SHTOOLS directory and enter
 
  make
