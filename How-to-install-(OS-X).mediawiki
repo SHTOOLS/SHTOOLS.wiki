@@ -40,6 +40,7 @@ To use the default OS X version of <code>python</code>, also add
 to your path. To use the brew versions instead, enter:
 
  brew install python
+ rehash
  pip install matplotlib ipython numpy
 
 <code>gfortran</code> and <code>FFTW3</code> are most easily installed using <code>brew</code>.To install brew, use the following command in the terminal window:
