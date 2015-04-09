@@ -12,7 +12,8 @@
 - Make all images publication quality.
 - Add Python 3 support.
 
-## To do / wish list
+## To do...
+- Look into using Doxygen for project documentation.
 - Make a configuration file to determine if underscores need to be appended to LAPACK and FFTW routine names.
 - Rewrite the Legendre functions such that they are accurate beyond degree 2800.
 - Rewrite the spherical harmonic rotation routines such that they are done using real harmonics as in Blanco et al. (1997).
