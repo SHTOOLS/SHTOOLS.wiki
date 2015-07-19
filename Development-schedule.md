@@ -1,16 +1,12 @@
 ## Releases
-### v0.3.1
-
-- Add man pages for Python routines, Python web documentation, and improve python help.
-- Add SHTOOLS grid and spherical harmonic coefficient Python classes (and associated attributes). 
-- Add package manager installation support (Brew, pip)
-- Add precomputed test results to ensure that a small number of routines work (1 Legendre function, 1 SH transform, and 1 LAPACK routine).
 
 ### v0.3.2
 
+- Add pip package manager installation support
 - Improve python examples, by adding gallery to the web page.
 - Make all images publication quality.
 - Add Python 3 support.
+- Add precomputed test results to ensure that a small number of routines work (1 Legendre function, 1 SH transform, and 1 LAPACK routine).
 
 ## To do...
 - Look into using Doxygen for project documentation.
