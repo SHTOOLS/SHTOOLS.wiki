@@ -1,4 +1,4 @@
-## Releases
+## Planned releases
 
 ### v0.3.2
 
