@@ -35,7 +35,7 @@ coeffs  = np.random.normal(size=2*nl*nl).reshape(2,nl,nl) #dimensions refer to (
 coeffs *= np.sqrt(power).reshape(1,nl,1)                  #multiply coefficients along l axis
 
 #---- spherical harmonics transform ----
-grid    = MakeGridDH(coeffs)
+grid    = MakeGridDH(coeffs,sampling=2)  #sampling=1 has nlon=nlat, sampling=2 has nlon=2*nlat
 
 #--- for plotting only ---
 plt.imshow(grid)
