@@ -15,7 +15,7 @@ make python-tests
 ### Import:
 ```python
 import pyshtools as shtools
-``
+```
 
 For **Anaconda users** you need to tell it to add the path for the local Python modules:
 ```
