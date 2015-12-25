@@ -1,7 +1,7 @@
 ### Install the dependencies LAPACK, BLAS, and FFTW:
 
 ```bash
-sudo apt-get install libblas-dev liblapack-dev g++ gfortran libfftw3-dev
+sudo apt-get install libblas-dev liblapack-dev g++ gfortran libfftw3-dev tcsh
 ```
 
 ### Compile & Install SHTOOLS:
