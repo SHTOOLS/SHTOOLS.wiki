@@ -17,9 +17,12 @@ make python-tests
 import pyshtools as shtools
 ```
 
-For **Anaconda users** you need to tell it to add the path for the local Python modules:
+
+For **Anaconda users** (Python 2.7) you need to copy pyshtools into Anaconda's pkgs directory:
+```bash
+cp -r /usr/local/lib/python2.7/site-packages/pyshtools/ ~/anaconda2/pkgs/
+```
+
 ```python
-import sys
-sys.path.append('/usr/local/lib/python2.7/site-packages')
 import pyshtools as shtools
 ```
