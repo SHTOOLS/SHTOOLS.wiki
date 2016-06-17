@@ -1,6 +1,6 @@
 ## Planned releases
 
-### v0.3.2
+### v0.3.3
 
 - Add pip package manager installation support.
 - Add python documentation for the SHTOOLS constants.
