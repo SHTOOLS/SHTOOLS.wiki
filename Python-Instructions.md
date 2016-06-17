@@ -28,11 +28,11 @@ sys.path.append('/shtoolspath')
 from pyshtools import MakeGridDH
 
 #---- generate normal distributed coefficients ----
-nl      = 201                 #201 degrees from l=0 to l=200
-ls      = np.arange(nl)       #this array contains the degrees
-power   = 1./(5**2+ls**2)**2  #coefficient power, scalelength: l=5
-coeffs  = np.random.normal(size=2*nl*nl).reshape(2,nl,nl) #dimensions refer to (a/b, l, m)
-coeffs *= np.sqrt(power).reshape(1,nl,1)                  #multiply coefficients along l axis
+nl      = 201                 # 201 degrees from l=0 to l=200
+ls      = np.arange(nl)       # this array contains the degrees
+power   = 1./(5**2+ls**2)**2  # coefficient power, scalelength: l=5
+coeffs  = np.random.normal(size=(2, nl, nl))  # dimensions refer to (a/b, l, m)
+coeffs *= np.sqrt(power)                      # multiply coefficients along l axis
 
 #---- spherical harmonics transform ----
 grid    = MakeGridDH(coeffs,sampling=2)  #sampling=1 has nlon=nlat, sampling=2 has nlon=2*nlat
