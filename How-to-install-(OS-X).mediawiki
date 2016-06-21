@@ -43,6 +43,12 @@ to your path. To use the brew versions instead, enter:
  rehash
  pip install matplotlib ipython numpy
 
+If you will be using python3, you will need to enter
+
+ brew install python3
+ rehash
+ pip3 install matplotlib ipython numpy
+
 <code>gfortran</code> and <code>FFTW3</code> are most easily installed using <code>brew</code>.To install brew, use the following command in the terminal window:
 
  ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
