@@ -3,7 +3,7 @@
 ### Installation
 
 1. Download the master branch of shtools
-1. Compile with `make python`
+1. Compile with `make`
 
 ### A short tour of SHTOOLS in Ipython
 import the pyshtools module: `import pyshtools as shtools`.
@@ -12,7 +12,9 @@ Explore the contents of the shtools library: `shtools.<TAB>`, where `<TAB>` is t
 
 Read the documentation of a function: `shtools.pyshexpanddh?`.
 
-Explore the SHTOOLS predefined constants : `shtools.constant<TAB>`.
+Explore the SHTOOLS constants : `shtools.constant<TAB>`.
+
+Print the info string of a SHTOOLS constants : `shtools.constant.constantname.info()`.
 
 ### spherical harmonics transforms
 Here is an example of generating a simple random field on the sphere from a given
