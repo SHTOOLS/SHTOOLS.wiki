@@ -13,6 +13,7 @@ SHTOOLS is an archive of Fortran 95 and Python software that can be used to perf
 * [[How to contribute]]
 * [[Coding conventions]]
 * [[Development schedule]]
+* [[Development fund]]
 * [[Contributors]]
 
 ''Keep up to date by following SHTOOLS on [https://twitter.com/SH_tools Twitter].''
