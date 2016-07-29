@@ -12,5 +12,6 @@
 - Make all images publication quality.
 - Rewrite the spherical harmonic rotation routines such that they are done using real harmonics as in Blanco et al. (1997).
 - Allow MakeGravGrid to output maps in geodetic coordinates.
+- Create MakeGravGridPoint, MakeGradGridPoint and MakeGeoidGridPoint for the calculations at any point on or above the ellipsoid.
 - Change NormalGravity to allow either geocentric or geodetic latitude.
 - Add an a priori power spectrum constraint to the routine SHExpandLSQ.
