@@ -15,3 +15,4 @@
 - Create MakeGravGridPoint, MakeGradGridPoint and MakeGeoidGridPoint for the calculations at any point on or above the ellipsoid.
 - Change NormalGravity to allow either geocentric or geodetic latitude.
 - Add an a priori power spectrum constraint to the routine SHExpandLSQ.
+- I/O support for the [ICGEM-format](http://icgem.gfz-potsdam.de/ICGEM/), including version 2
