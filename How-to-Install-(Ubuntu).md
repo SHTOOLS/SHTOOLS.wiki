@@ -11,7 +11,7 @@ pip install .
 This will install pyshtools to the system python library directory. It automatically determines
 whether you are using anaconda and puts it into the correct path.
 
-### Install the Python Library (development version)
+### Install the Python Library (development installation)
 go to the SHTOOLS directory that contains the file ```setup.py```. Then execute:
 ```bash
 pip install -v -e .
