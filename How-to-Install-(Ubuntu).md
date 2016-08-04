@@ -16,8 +16,8 @@ go to the SHTOOLS directory that contains the file ```setup.py```. Then execute:
 ```bash
 pip install -v -e .
 ``` 
-This will build the library inplace (under pyshtools) and makes a link to the system python folder. The advantage is,
-that the python parts of SHTOOLS can be edited without rebuilding the whole library in place.
+This will build the library inplace (under pyshtools) and makes a link to the system python folder. The advantage of
+such an installation is, that the python parts of SHTOOLS can be edited without rebuilding the whole library in place.
 
 ### Fortran only
 ### Compile the SHTOOLS Fortran library:
