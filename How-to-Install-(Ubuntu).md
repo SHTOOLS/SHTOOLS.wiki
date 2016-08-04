@@ -1,23 +1,31 @@
-### Install the dependencies LAPACK, BLAS, and FFTW:
-
+### Install the Requirements (LAPACK, BLAS, and FFTW):
 ```bash
 sudo apt-get install libblas-dev liblapack-dev g++ gfortran libfftw3-dev tcsh
 ```
 
-### Compile & Install SHTOOLS:
+### Install the Python Library (standard installation)
+go to the SHTOOLS directory that contains the file ```setup.py```. Then execute:
 ```bash
-make
-sudo make install
-make python-tests
-# make fortran-tests
+pip install .
+```
+This will install pyshtools to the system python library directory. It automatically determines
+whether you are using anaconda and puts it into the correct path.
+
+### Install the Python Library (development version)
+go to the SHTOOLS directory that contains the file ```setup.py```. Then execute:
+```bash
+pip install -v -e .
+``` 
+This will build the library inplace (under pyshtools) and makes a link to the system python folder. The advantage is,
+that the python parts of SHTOOLS can be edited without rebuilding the whole library in place.
+
+### Fortran only
+### Compile the SHTOOLS Fortran library:
+```bash
+make fortran
 ```
 
-For **Anaconda users** (Python 2.7) you need to copy pyshtools into Anaconda's pkgs directory:
-```bash
-cp -r /usr/local/lib/python2.7/site-packages/pyshtools/ ~/anaconda2/pkgs/
-```
-
-### Import:
+### Import with:
 ```python
-import pyshtools as shtools
+import pyshtools
 ```
