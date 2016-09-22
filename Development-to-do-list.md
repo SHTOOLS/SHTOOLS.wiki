@@ -1,10 +1,8 @@
-## To do
-
-### Top priorities
+## Top priorities
 - Fix fortran STOP statements by reporting errors in the fortran code and using a callback statement in PythonWrappers.f95
 - Create a routine that checks the validity of all keyword arguments (name and value) that are input into the three main classes. 
 
-### Wish list
+## Wish list
 - Add unittests for all routines.
 - Create MakeGravGridPoint, MakeGradGridPoint and MakeGeoidGridPoint for the calculations at any point on or above the ellipsoid.
 - Rewrite all html documentation using something like sphinx that has better support for galleries and displaying python code.
