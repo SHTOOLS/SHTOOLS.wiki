@@ -1,7 +1,7 @@
 ## Install SHTOOLS fortran package on Arch Linux
 The fortran part of SHTOOLS can be installed using the package provided on the [Arch User Repository](https://aur.archlinux.org/packages/shtools-fortran/).
 
-To install, open a terminal, download the AUR package, and execute (makepkg)[https://wiki.archlinux.org/index.php/Makepkg]:
+To install, open a terminal, download the AUR package, and execute [makepkg](https://wiki.archlinux.org/index.php/Makepkg):
 
 ****Get and extract the AUR package****
 
