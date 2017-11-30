@@ -27,7 +27,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 sys.path.append('/shtoolspath')
-from pyshtools import MakeGridDH
+from pyshtools.expand import MakeGridDH
 
 #---- generate normal distributed coefficients ----
 nl      = 201                 # 201 degrees from l=0 to l=200
